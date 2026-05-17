@@ -1,0 +1,26 @@
+# Compiled class files
+*.class
+
+# Compiled output directories
+/out/
+target/
+
+# IDE specific files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Log files
+*.log
+
+data/
+
+IT620_Project.pdf
+project_analysis.md
+
+diagrams/
+generate_diagrams.py
+Design_Report.md
+plantuml.jar
